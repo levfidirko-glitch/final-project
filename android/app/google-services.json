@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "748509751444",
+    "project_id": "campushub-ca5eb",
+    "storage_bucket": "campushub-ca5eb.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:748509751444:android:f3b89ec0d2e0c10b4eec81",
+        "android_client_info": {
+          "package_name": "com.example.campus_hub"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFERUeoimnuhWhhx4hHs34MG7vTLQPBc4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:748509751444:android:f9c78ca44c8b5d284eec81",
+        "android_client_info": {
+          "package_name": "com.example.flutter_application_1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAFERUeoimnuhWhhx4hHs34MG7vTLQPBc4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

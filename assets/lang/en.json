@@ -1,0 +1,17 @@
+{
+  "app_name": "Campus Hub",
+  "login": "Login",
+  "create_account": "Create account",
+  "email": "Email",
+  "password": "Password",
+  "news": "News",
+  "animation": "Animation",
+  "map": "Map",
+  "qr": "QR",
+  "settings": "Settings",
+  "dark_theme": "Dark theme",
+  "language": "Language",
+  "scan_qr": "Scan QR code",
+  "scan_result": "Scan result",
+  "logout": "Logout"
+}

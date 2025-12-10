@@ -1,0 +1,17 @@
+{
+  "app_name": "Campus Hub",
+  "login": "Войти",
+  "create_account": "Создать аккаунт",
+  "email": "Эл. почта",
+  "password": "Пароль",
+  "news": "Новости",
+  "animation": "Анимация",
+  "map": "Карта",
+  "qr": "QR",
+  "settings": "Настройки",
+  "dark_theme": "Тёмная тема",
+  "language": "Язык",
+  "scan_qr": "Сканируйте QR-код",
+  "scan_result": "Результат сканирования",
+  "logout": "Выйти"
+}
